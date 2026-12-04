@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b0620">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAMAAABlApw1AAAAYFBMVEWm2K9LXulXWuJpVNdiVtt/TMt5Ts50UNFvUtSqPrGnP7OjQLWfQridQ7maQ7uWRb2TRr6PR8GKScSES8fnKo3bLpXUMJnQMZvMM53GNaHCNqO9OKa4OamzO6yuPa8MBiDSvASnAAAEaUlEQVR42tXbV3rjMAyFUTBOm5IpmV61/12OxCrbMnGpbxzgYgXnf0ksEpTPY/NlY77W+Vbme5sfq/lZ5leb33X+tPlb51Wa13He1Hmb5ulJyP2DAf78YwEO/UMBHv3vhNw/EODTjwc49cMBXv1ogFs/GODXjwU49kMBnv3vhdwPBPj26wHO/WqAd78W4N6vBPj39wMI/B+E3N8LoPB3Ajj8lwNI/BcDWPyXAmj8H4Xcvx1A5N8MYPJvBVD5NwK4/OcBZP6zADb/aQCd/ySAz38cQOg/CmD0Pwu5fxXA6W8BpP4awOovAbT+HMDrTwHE/hjA7F8CqP1zALf/Wcj9n4TcvxVA5d8I4PKfB5D5zwLY/KcBdP6TAD7/cQCh/yiA0b8OoPSvAjj9LYDUfyfk/hKwxz/9z9nrzwHD/ukas8efAkb907Vm3B8DBv3TNWfUvwR48s8FY/45YMw/XX+G/Hfizr8U4P5VgBv/NA34W4Aj/6pA9dcAV/5aoPtLgIe/P+cBgD8HePOnAsR/Lz79SwHkjwHGvx8uBGD+JcClf5ow/xxg+fsTCuj678Wrvxb0/S1A+X4xC1D8NUD7/rIK0PwlYO/3o8TZSwxxegGqPwfs9Eud/fxOAuJPAfr5g+LfUxCCVoD4YwBwfqL5xwtCUAsQ/4Ng5z+qf7QgBL0A8c8B0PmV7h8rCAEoQPwPgp2/Af6RghCQAsS/DuidH5oG9PyrgO75J+LHC0KAChB/C+if3xoG9P01QDl/tgtQ/CVAOz83C9D8OUA9/4f8aEEIWAHiTwH6/YVRgO5/FOz+xSYA8C8ByP2RSQDinwOg+y/zgEv+R8Hu76wDLvqPAjr3j8YBl/3rgN79qW1Ax78K6N7/mvwjQ/wtoH9/bRnQ9dcA5f7dMKDvLwHa/oBdgOLPAer+g8kHDeJPAfr+hlWA6o8BwP6JyUc94j8Itj9jcqyC+OcAaP/H5GAL8R8E218yOVpE/C2gv39lcriL+GuAsj82GRyvT4i/BKj7bwYXHJA/B+j7e3YBfX8KAPYPzQIUfwxA9ietAjT/EoDtfzr1zwHg/qpJgO4/CLx/69O/DlD2h18+APHfCr7/7NLfAoD9bY/+GoDsn79oAOgvAdj+vEN/DkD3//35UwD+fsGdPwaMvL/w5l8CBt+PuPn7UwKG37+48t/Knvc75r8fbrcCht4fWf7+PPK3gPH3Uwbfj+f+GvDi77+g+yPdXwJo/TmA158CiP0xgNm/BFD75wBu/42Q+9cBlP5VAKe/BZD6awCrvwTQ+nMArz8FEPtjALN/CaD2zwHc/hsh968COP0tgNRfA1j9JYDWnwN4/SmA2B8DmP1LALV/DuD23wi5vwTQ+nMArz8FEPtjALM/CLl/DuD2ByH35wBefwog9scAZv8SQO2fA7j9Qcj9qwBOfwsg9dcAVn8JoPXnAF5/CiD2xwBm/xJA7Z8DuP1ByP0lgNafA3j9KYDYHwOY/UsAtX8O4PYHIfenAGJ/+AdoChp2lOO8XAAAAABJRU5ErkJggg==">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAMAAABlApw1AAAAYFBMVEWm2K9LXulXWuJpVNdiVtt/TMt5Ts50UNFvUtSqPrGnP7OjQLWfQridQ7maQ7uWRb2TRr6PR8GKScSES8fnKo3bLpXUMJnQMZvMM53GNaHCNqO9OKa4OamzO6yuPa8MBiDSvASnAAAEaUlEQVR42tXbV3rjMAyFUTBOm5IpmV61/12OxCrbMnGpbxzgYgXnf0ksEpTPY/NlY77W+Vbme5sfq/lZ5leb33X+tPlb51Wa13He1Hmb5ulJyP2DAf78YwEO/UMBHv3vhNw/EODTjwc49cMBXv1ogFs/GODXjwU49kMBnv3vhdwPBPj26wHO/WqAd78W4N6vBPj39wMI/B+E3N8LoPB3Ajj8lwNI/BcDWPyXAmj8H4Xcvx1A5N8MYPJvBVD5NwK4/OcBZP6zADb/aQCd/ySAz38cQOg/CmD0Pwu5fxXA6W8BpP4awOovAbT+HMDrTwHE/hjA7F8CqP1zALf/Wcj9n4TcvxVA5d8I4PKfB5D5zwLY/KcBdP6TAD7/cQCh/yiA0b8OoPSvAjj9LYDUfyfk/hKwxz/9z9nrzwHD/ukas8efAkb907Vm3B8DBv3TNWfUvwR48s8FY/45YMw/XX+G/Hfizr8U4P5VgBv/NA34W4Aj/6pA9dcAV/5aoPtLgIe/P+cBgD8HePOnAsR/Lz79SwHkjwHGvx8uBGD+JcClf5ow/xxg+fsTCuj678Wrvxb0/S1A+X4xC1D8NUD7/rIK0PwlYO/3o8TZSwxxegGqPwfs9Eud/fxOAuJPAfr5g+LfUxCCVoD4YwBwfqL5xwtCUAsQ/4Ng5z+qf7QgBL0A8c8B0PmV7h8rCAEoQPwPgp2/Af6RghCQAsS/DuidH5oG9PyrgO75J+LHC0KAChB/C+if3xoG9P01QDl/tgtQ/CVAOz83C9D8OUA9/4f8aEEIWAHiTwH6/YVRgO5/FOz+xSYA8C8ByP2RSQDinwOg+y/zgEv+R8Hu76wDLvqPAjr3j8YBl/3rgN79qW1Ax78K6N7/mvwjQ/wtoH9/bRnQ9dcA5f7dMKDvLwHa/oBdgOLPAer+g8kHDeJPAfr+hlWA6o8BwP6JyUc94j8Itj9jcqyC+OcAaP/H5GAL8R8E218yOVpE/C2gv39lcriL+GuAsj82GRyvT4i/BKj7bwYXHJA/B+j7e3YBfX8KAPYPzQIUfwxA9ietAjT/EoDtfzr1zwHg/qpJgO4/CLx/69O/DlD2h18+APHfCr7/7NLfAoD9bY/+GoDsn79oAOgvAdj+vEN/DkD3//35UwD+fsGdPwaMvL/w5l8CBt+PuPn7UwKG37+48t/Knvc75r8fbrcCht4fWf7+PPK3gPH3Uwbfj+f+GvDi77+g+yPdXwJo/TmA158CiP0xgNm/BFD75wBu/42Q+9cBlP5VAKe/BZD6awCrvwTQ+nMArz8FEPtjALN/CaD2zwHc/hsh968COP0tgNRfA1j9JYDWnwN4/SmA2B8DmP1LALV/DuD23wi5vwTQ+nMArz8FEPtjALM/CLl/DuD2ByH35wBefwog9scAZv8SQO2fA7j9Qcj9qwBOfwsg9dcAVn8JoPXnAF5/CiD2xwBm/xJA7Z8DuP1ByP0lgNafA3j9KYDYHwOY/UsAtX8O4PYHIfenAGJ/+AdoChp2lOO8XAAAAABJRU5ErkJggg==">
+<title>محفظة IDs ببجي</title>
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;min-height:100vh;font-family:system-ui,"Segoe UI",Tahoma,Arial,sans-serif;color:#fff;background:linear-gradient(120deg,#12002b,#3a0ca3,#00b4d8,#f72585,#7209b7,#12002b);background-size:400% 400%;animation:bg 14s ease infinite;padding:env(safe-area-inset-top) 0 40px}
+@keyframes bg{0%{background-position:0 50%}50%{background-position:100% 50%}100%{background-position:0 50%}}
+.wrap{max-width:480px;margin:0 auto;padding:18px 16px}
+h1{text-align:center;font-size:28px;margin:10px 0 4px;background:linear-gradient(90deg,#fff,#ffe66d,#4cc9f0,#fff);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 5s linear infinite;filter:drop-shadow(0 0 12px #f72585aa)}
+@keyframes shine{to{background-position:300% 0}}
+.sub{text-align:center;opacity:.8;font-size:14px;margin-bottom:18px}
+.card{background:rgba(10,5,30,.55);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.18);border-radius:18px;padding:14px;margin-bottom:14px;box-shadow:0 0 22px rgba(114,9,183,.45)}
+input{width:100%;padding:13px;margin-bottom:10px;border-radius:12px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.1);color:#fff;font-size:16px;outline:none}
+input:focus{border-color:#4cc9f0;box-shadow:0 0 10px #4cc9f0}
+input::placeholder{color:#ffffffaa}
+button{font:inherit;cursor:pointer;border:0;color:#fff;border-radius:12px;padding:12px 14px;font-weight:700;transition:transform .1s}
+button:active{transform:scale(.95)}
+.add{width:100%;background:linear-gradient(90deg,#f72585,#7209b7,#4361ee,#f72585);background-size:300% 100%;animation:shine 4s linear infinite;font-size:16px}
+.top{display:block;width:100%;text-align:center;text-decoration:none;color:#111;background:linear-gradient(90deg,#ffe66d,#ff9f1c,#ffe66d);background-size:300% 100%;animation:shine 3s linear infinite;border-radius:14px;padding:15px;font-weight:800;font-size:17px;margin-bottom:14px;box-shadow:0 0 20px #ff9f1caa}
+.item{display:flex;align-items:center;gap:8px;justify-content:space-between}
+.info{min-width:0}
+.nm{font-weight:800;font-size:17px}
+.id{font-family:monospace;font-size:15px;letter-spacing:1px;opacity:.9;direction:ltr;text-align:right;word-break:break-all}
+.btns{display:flex;gap:6px;flex-shrink:0}
+.cp{background:linear-gradient(135deg,#4361ee,#4cc9f0)}
+.cp.ok{background:#2ecc71}
+.del{background:rgba(255,60,90,.6);padding:12px}
+.empty{text-align:center;opacity:.8;padding:18px}
+footer{text-align:center;margin-top:20px;font-size:13px;opacity:.85}
+.note{font-size:12px;opacity:.7;text-align:center;margin-top:8px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>🎮 محفظة IDs ببجي</h1>
+<div class="sub">احفظ الـ IDs بأسماء انت بتكتبها، وانسخ بضغطة</div>
+<a class="top" target="_blank" rel="noopener" href="https://www.midasbuy.com/midasbuy/eg/buy/pubgm?adtag=popup.topup&from=self.midasbuy_saas#/pages/shop/currency">⚡ افتح شحن Midasbuy</a>
+<div class="card">
+<input id="n" placeholder="الاسم (مثلا: أنا / صاحبي)" maxlength="40" autocomplete="off">
+<input id="i" placeholder="ID اللاعب" inputmode="numeric" maxlength="20" autocomplete="off">
+<button class="add" id="add">➕ حفظ</button>
+</div>
+<div id="list"></div>
+<div class="note">البيانات محفوظة في تليفونك بس. ماتكتبش أي باسورد هنا.</div>
+<footer>تصميم Zeyadnasser</footer>
+</div>
+<script>
+const K='pubg_ids_v1';
+let d=[];try{d=JSON.parse(localStorage.getItem(K)||'[]')}catch(e){}
+const L=document.getElementById('list');
+function save(){localStorage.setItem(K,JSON.stringify(d))}
+function esc(s){const x=document.createElement('div');x.textContent=s;return x.innerHTML}
+function render(){
+ if(!d.length){L.innerHTML='<div class="card empty">لسه مفيش IDs محفوظة</div>';return}
+ L.innerHTML=d.map((p,k)=>`<div class="card item"><div class="info"><div class="nm">${esc(p.n)}</div><div class="id">${esc(p.i)}</div></div><div class="btns"><button class="cp" data-c="${k}">📋 نسخ</button><button class="del" data-d="${k}">🗑</button></div></div>`).join('')
+}
+async function copy(t){try{await navigator.clipboard.writeText(t)}catch(e){const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}}
+L.onclick=async e=>{
+ const c=e.target.closest('[data-c]'),x=e.target.closest('[data-d]');
+ if(c){await copy(d[c.dataset.c].i);c.textContent='✅ اتنسخ';c.classList.add('ok');setTimeout(render,1200)}
+ if(x&&confirm('مسح؟')){d.splice(x.dataset.d,1);save();render()}
+};
+document.getElementById('add').onclick=()=>{
+ const n=document.getElementById('n').value.trim(),i=document.getElementById('i').value.replace(/\s/g,'');
+ if(!n||!i){alert('اكتب الاسم والـ ID');return}
+ d.push({n,i});save();render();document.getElementById('n').value='';document.getElementById('i').value=''
+};
+render();
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');
+</script>
+</body>
+</html>
